@@ -7,7 +7,7 @@ import os
 import numpy as np
 
 
-class BasicVectorDB(VectorDB):
+class BasicVectorDB():
     def __init__(
         self, kb_id: str, storage_directory: str = "~/dsRAG", use_faiss: bool = True
     ) -> None:
