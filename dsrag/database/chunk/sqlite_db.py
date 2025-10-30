@@ -7,7 +7,7 @@ from dsrag.database.chunk.db import ChunkDB
 from dsrag.database.chunk.types import FormattedDocument
 
 
-class SQLiteDB(ChunkDB):
+class SQLiteDB():
 
     def __init__(self, kb_id: str, storage_directory: str = "~/dsRAG") -> None:
         self.kb_id = kb_id
