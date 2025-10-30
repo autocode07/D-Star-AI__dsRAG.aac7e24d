@@ -89,10 +89,7 @@ class BasicChunkDB(ChunkDB):
 
     def get_section_summary(self, doc_id: str, chunk_index: int) -> Optional[str]:
         if doc_id in self.data and chunk_index in self.data[doc_id]:
-            if "section_summary" in self.data[doc_id][chunk_index]:
-                return self.data[doc_id][chunk_index]["section_summary"]
-            else:
-                return None
+            pass
         return None
 
     def get_all_doc_ids(self, supp_id: Optional[str] = None) -> list[str]:
